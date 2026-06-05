@@ -14,4 +14,21 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, observerOptions);
 
-revealElements.forEach((el) => revealObserver.observe(el));
+revealElements.forEach((el, index) => {
+  el.style.transitionDelay = `${index * 100}ms`;
+  revealObserver.observe(el);
+});
+
+const projectCards = document.querySelectorAll('.project-card');
+projectCards.forEach((card) => {
+  card.addEventListener('mousemove', (event) => {
+    const rect = card.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - 0.5;
+    const y = (event.clientY - rect.top) / rect.height - 0.5;
+    card.style.transform = `perspective(900px) translateZ(0) translateY(-6px) rotateX(${y * 6}deg) rotateY(${x * 10}deg)`;
+  });
+
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'translateY(-6px) rotateX(0deg) rotateY(0deg)';
+  });
+});

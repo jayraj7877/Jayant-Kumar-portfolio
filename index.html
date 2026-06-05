@@ -4,21 +4,52 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jayant Kumar | Senior Android Developer</title>
+  <meta name="description" content="Senior Android Developer building scalable native mobile products with Kotlin, Jetpack Compose, clean architecture, and high-performance delivery." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="page-bg"></div>
+
+  <nav class="site-nav">
+    <a class="logo" href="#home">Jayant Kumar</a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
   <header class="hero section" id="home">
-    <div class="hero-inner">
+    <div class="hero-inner reveal">
       <p class="eyebrow">Senior Android Developer</p>
-      <h1 class="headline">I build native Android apps with polished UI and scalable architecture</h1>
-      <p class="subtitle">
-        Experienced Android developer specializing in Kotlin, Jetpack Compose, clean architecture, and performance-driven mobile products.
-      </p>
+      <h1 class="headline">I build polished Android apps with clean architecture, performance, and business impact.</h1>
+      <p class="subtitle">Trusted by product and engineering teams to ship native mobile experiences that feel premium, stable, and production-ready.</p>
+
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">View projects</a>
-        <a class="btn btn-secondary" href="#contact">Contact me</a>
-        <a class="btn btn-primary" href="resume/Jayant_Kumar__Resume.pdf" download="Jayant_Kumar_Resume.pdf">Download resume</a>
+        <a class="btn btn-secondary" href="#contact">Talk to me</a>
+        <a class="btn btn-outline" href="resume/Jayant_Kumar__Resume.pdf" download="Jayant_Kumar_Resume.pdf">Download resume</a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <strong>8+</strong>
+          <span>Years in Android</span>
+        </div>
+        <div>
+          <strong>20+</strong>
+          <span>Apps shipped</span>
+        </div>
+        <div>
+          <strong>35%</strong>
+          <span>Avg. speed gains</span>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span>
+        <p>Scroll to explore</p>
       </div>
     </div>
   </header>
@@ -27,140 +58,121 @@
     <section class="about section reveal" id="about">
       <div class="section-intro">
         <span class="section-label">About</span>
-        <h2>Building Android experiences that feel native, polished, and reliable.</h2>
+        <h2>Building native Android experiences with modern architecture and measurable product value.</h2>
       </div>
+
       <div class="about-grid">
-        <div class="about-card">
-          <h3>Android architecture</h3>
-          <p>
-            I build scalable Android apps using Kotlin, Jetpack Compose, MVVM, and modern libraries for maintainable code.
-          </p>
+        <div class="about-panel reveal">
+          <h3>Senior Android Engineering</h3>
+          <p>With deep expertise in Kotlin, Jetpack Compose, and layered mobile architecture, I deliver apps that scale across releases while keeping UX, performance, and reliability strong.</p>
+          <ul class="about-list">
+            <li>Modular codebases with clear layers and reusable components.</li>
+            <li>Performance tuning for smooth animations, reduced memory, and battery efficiency.</li>
+            <li>Robust delivery through tests, CI pipelines, and production monitoring.</li>
+          </ul>
         </div>
-        <div class="about-card">
-          <h3>Performance & quality</h3>
-          <p>
-            I deliver smooth mobile experiences with lifecycle-aware components, Coroutines, Flow, and robust test coverage.
-          </p>
+
+        <div class="about-card reveal">
+          <h3>Architecture & modularity</h3>
+          <p>Designing clean, maintainable app layers with MVVM, Hilt, Room, and Compose to accelerate delivery and reduce long-term development cost.</p>
         </div>
-        <div class="about-card">
-          <h3>Product delivery</h3>
-          <p>
-            I partner with design and product teams to ship features quickly while keeping UX and stability top of mind.
-          </p>
+
+        <div class="about-card reveal">
+          <h3>Performance-first mobile</h3>
+          <p>Improving startup speed, memory usage, and background processing with Coroutines, Flow, WorkManager, and lifecycle-aware components.</p>
+        </div>
+
+        <div class="about-card reveal">
+          <h3>Delivery & collaboration</h3>
+          <p>Partnering with product, design, backend, and QA teams to launch resilient Android releases with a strong focus on UX and maintainability.</p>
         </div>
       </div>
     </section>
 
-    <section class="projects section" id="projects">
+    <section class="projects section reveal" id="projects">
       <div class="section-intro">
-        <span class="section-label">Resume Projects</span>
-        <h2>Projects from my resume</h2>
+        <span class="section-label">Projects</span>
+        <h2>Selected work with measurable outcomes.</h2>
       </div>
-      <div class="project-grid">
-        <article class="project-card reveal">
-          <div class="project-meta">Utility / Mobile</div>
+
+      <article class="featured-project reveal">
+        <div>
+          <div class="project-meta">Featured work</div>
           <h3>AI Cleaner</h3>
-          <p>
-            Developed and scaled an Android cleaner application with automated junk detection and optimization using WorkManager for reliable background processing.
-          </p>
+          <p>Led architecture and product delivery for a native Android utility app with intelligent cleanup recommendations, background optimization, and a polished mobile UX.</p>
+        </div>
+        <div class="project-actions">
           <div class="project-tags">
             <span>Kotlin</span>
             <span>WorkManager</span>
             <span>Performance</span>
           </div>
           <a class="project-link" href="project-ai-cleaner.html">View details</a>
-        </article>
+        </div>
+      </article>
 
+      <div class="project-grid">
         <article class="project-card reveal">
-          <div class="project-meta">AI / Mobile</div>
-          <h3>Photo-Gen App</h3>
-          <p>
-            Built an AI-powered Android app for image generation using ModelsLab APIs, featuring responsive UI, image preview, sharing, and downloads.
-          </p>
-          <div class="project-tags">
-            <span>MVVM</span>
-            <span>Clean Architecture</span>
-            <span>API</span>
-          </div>
-          <a class="project-link" href="project-photo-gen.html">View details</a>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-meta">Enterprise / Field</div>
-          <h3>Superior Propane</h3>
-          <p>
-            Built an offline-first enterprise app for field technicians with Microsoft SSO authentication and real-time synchronization.
-          </p>
-          <div class="project-tags">
-            <span>Room</span>
-            <span>Offline-first</span>
-            <span>Sync</span>
-          </div>
-          <a class="project-link" href="project-superior-propane.html">View details</a>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-meta">E-commerce / Cross-platform</div>
-          <h3>Ambrosia</h3>
-          <p>
-            Developed a React Native e-commerce app with payment integration and Firebase support, improving load performance by 35%.
-          </p>
-          <div class="project-tags">
-            <span>React Native</span>
-            <span>Firebase</span>
-            <span>Razorpay</span>
-          </div>
-          <a class="project-link" href="project-ambrosia.html">View details</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="screenshots section reveal" id="screenshots">
-      <div class="section-intro">
-        <span class="section-label">App UI</span>
-        <h2>Android app screenshots</h2>
-      </div>
-      <div class="screenshot-grid">
-        <article class="screenshot-card">
-          <img src="screenshot-1.svg" alt="AI Cleaner app screenshot 1" />
-          <div class="screenshot-meta">
+          <div>
+            <div class="project-meta">Utility / Mobile</div>
             <h3>AI Cleaner</h3>
-            <p>Dashboard showing junk detection, optimization actions, and status summary.</p>
+            <p>Developed and scaled an Android cleaner application with automated junk detection and optimization using WorkManager for reliable background processing.</p>
+          </div>
+          <div class="project-card-footer">
+            <div class="project-tags">
+              <span>Kotlin</span>
+              <span>WorkManager</span>
+              <span>Performance</span>
+            </div>
+            <a class="project-link" href="project-ai-cleaner.html">View details</a>
           </div>
         </article>
-        <article class="screenshot-card">
-          <img src="screenshot-5.svg" alt="AI Cleaner app screenshot 2" />
-          <div class="screenshot-meta">
-            <h3>AI Cleaner</h3>
-            <p>Background processing and cleanup results with performance insights.</p>
-          </div>
-        </article>
-        <article class="screenshot-card">
-          <img src="screenshot-2.svg" alt="Photo-Gen app screenshot 1" />
-          <div class="screenshot-meta">
+
+        <article class="project-card reveal">
+          <div>
+            <div class="project-meta">AI / Mobile</div>
             <h3>Photo-Gen App</h3>
-            <p>Prompt entry and image generation UI, built for quick creativity.</p>
+            <p>Built an AI-powered Android app for image generation using ModelsLab APIs, featuring responsive UI, image preview, sharing, and downloads.</p>
+          </div>
+          <div class="project-card-footer">
+            <div class="project-tags">
+              <span>MVVM</span>
+              <span>Clean Architecture</span>
+              <span>API</span>
+            </div>
+            <a class="project-link" href="project-photo-gen.html">View details</a>
           </div>
         </article>
-        <article class="screenshot-card">
-          <img src="screenshot-6.svg" alt="Photo-Gen app screenshot 2" />
-          <div class="screenshot-meta">
-            <h3>Photo-Gen App</h3>
-            <p>Preview screen with sharing, download, and gallery management options.</p>
-          </div>
-        </article>
-        <article class="screenshot-card">
-          <img src="screenshot-3.svg" alt="Superior Propane app screenshot" />
-          <div class="screenshot-meta">
+
+        <article class="project-card reveal">
+          <div>
+            <div class="project-meta">Enterprise / Field</div>
             <h3>Superior Propane</h3>
-            <p>Offline-first technician app with sync status and field task overview.</p>
+            <p>Built an offline-first enterprise app for field technicians with Microsoft SSO authentication and real-time synchronization.</p>
+          </div>
+          <div class="project-card-footer">
+            <div class="project-tags">
+              <span>Room</span>
+              <span>Offline-first</span>
+              <span>Sync</span>
+            </div>
+            <a class="project-link" href="project-superior-propane.html">View details</a>
           </div>
         </article>
-        <article class="screenshot-card">
-          <img src="screenshot-4.svg" alt="Ambrosia app screenshot" />
-          <div class="screenshot-meta">
+
+        <article class="project-card reveal">
+          <div>
+            <div class="project-meta">E-commerce / Cross-platform</div>
             <h3>Ambrosia</h3>
-            <p>E-commerce mobile UI with product cards, navigation, and payment flows.</p>
+            <p>Developed a React Native e-commerce app with payment integration and Firebase support, improving load performance by 35%.</p>
+          </div>
+          <div class="project-card-footer">
+            <div class="project-tags">
+              <span>React Native</span>
+              <span>Firebase</span>
+              <span>Razorpay</span>
+            </div>
+            <a class="project-link" href="project-ambrosia.html">View details</a>
           </div>
         </article>
       </div>
@@ -169,7 +181,7 @@
     <section class="skills section reveal" id="skills">
       <div class="section-intro">
         <span class="section-label">Skills</span>
-        <h2>Core Android expertise</h2>
+        <h2>Core Android and mobile strengths.</h2>
       </div>
       <ul class="skills-list">
         <li>Kotlin & Coroutines</li>
@@ -182,12 +194,16 @@
     </section>
   </main>
 
-  <footer class="footer section" id="contact">
+  <footer class="footer section reveal" id="contact">
     <div class="section-intro">
       <span class="section-label">Contact</span>
-      <h2>Let’s build your next Android product.</h2>
+      <h2>Ready to deliver your next Android product.</h2>
     </div>
-    <p class="footer-copy">Email me at <a href="mailto:hello@jayantkumar.dev">hello@jayantkumar.dev</a> or connect on LinkedIn.</p>
+    <p class="footer-copy">Email me at <a href="mailto:jayntkumar7777@gmail.com">jayntkumar7777@gmail.com</a> or call <a href="tel:+917976085985">+91 79760 85985</a> for a quick discussion.</p>
+    <div class="footer-actions">
+      <a class="btn btn-primary" href="mailto:jayntkumar7777@gmail.com">Email me</a>
+      <a class="btn btn-secondary" href="resume/Jayant_Kumar__Resume.pdf" download="Jayant_Kumar_Resume.pdf">Download resume</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
